@@ -3,7 +3,7 @@
 **Robotics Engineer · Lecturer in CSE · Mentor at CAIR**  
 United International University, Dhaka, Bangladesh
 
-My work spans field robotics, real-time control, and robot perception. I established the recruitment process and a three-month training program for both of UIU’s rover teams.
+My work spans field robotics, real-time control, and robot perception. 
 
 ### [UIU Mars Rover Team](https://marsrover.uiu.ac.bd/)
 
@@ -13,4 +13,4 @@ I led the team that built **TELOS**, which [placed third at the 2023 Anatolian R
 
 As a faculty mentor and engineer, I worked with students to develop [**AEGIS**](https://rescuerover.uiu.ac.bd/projects.html), our robot for urban search and rescue. We finished **third among nine newcomer teams** at our RoboCup Rescue debut in 2026.
 
-[Interactive MOSFET demo](https://abidh56.github.io/Classroom/Electronics/Mosfet/index.html) · [Faculty profile](https://cse.uiu.ac.bd/faculty/hossain-md-abid/) · [abid@cse.uiu.ac.bd](mailto:abid@cse.uiu.ac.bd)
+[Faculty profile](https://cse.uiu.ac.bd/faculty/hossain-md-abid/) · [abid@cse.uiu.ac.bd](mailto:abid@cse.uiu.ac.bd)
