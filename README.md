@@ -7,7 +7,7 @@ My work spans field robotics, real-time control, and robot perception.
 
 #### [UIU Mars Rover Team](https://marsrover.uiu.ac.bd/)
 
-I led the team that built **TELOS**, which [placed third at the 2023 Anatolian Rover Challenge](https://www.thedailystar.net/campus/noticeboard/news/uiu-mars-rover-secured-3rd-place-the-anatolian-rover-challenge-2023-3390966). I’ve worked on five generations of Mars rovers, from **MAVEN** to **AURION**. I now mentor the team, which [placed third worldwide](https://urc.marssociety.org/home/about-urc/urc2026-scores) at the 2026 University Rover Challenge.
+I led the team that built **TELOS**, which placed third at the [2023 Anatolian Rover Challenge](https://www.thedailystar.net/campus/noticeboard/news/uiu-mars-rover-secured-3rd-place-the-anatolian-rover-challenge-2023-3390966). I’ve worked on five generations of Mars rovers, from **MAVEN** to **AURION**. I now mentor the team, which [placed third worldwide](https://urc.marssociety.org/home/about-urc/urc2026-scores) at the 2026 University Rover Challenge.
 
 #### [UIU Rescue Rover Team](https://rescuerover.uiu.ac.bd/)
 
